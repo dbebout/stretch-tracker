@@ -1,5 +1,5 @@
 // Bump CACHE whenever you change the app so phones pick up the new version.
-const CACHE = 'stretch-tracker-v1';
+const CACHE = 'stretch-tracker-v2';
 const ASSETS = ['./', './index.html', './manifest.webmanifest',
   './icons/icon-192.png', './icons/icon-512.png', './icons/apple-touch-icon.png'];
 
